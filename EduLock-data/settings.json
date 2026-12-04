@@ -1,0 +1,21 @@
+{
+  "ClassName": "\u4E5D(4)\u73ED",
+  "TimetablePath": "d:\\lock\\t.yml.txt",
+  "AutoLockMode": 0,
+  "Protection": 2,
+  "ExemptSubjects": [
+    "\u5348\u4F11",
+    "\u65E9\u8BFB",
+    "\u65E9\u64CD",
+    "\u773C\u4FDD\u5065\u64CD"
+  ],
+  "BlockKeyboard": false,
+  "BlockTaskManager": true,
+  "HideTaskbar": true,
+  "CutNetworkOnLock": false,
+  "BlockSitesOnLock": false,
+  "BlockedSites": [],
+  "PasswordHash": "F0A7987D414319A1AED450B82E7603CBEA2887D506F84F8F8E7895DCBA5016A2",
+  "PasswordSalt": "B9269541B0E932A63EB0734E3AD1C14E",
+  "Apps": []
+}
